@@ -10,8 +10,8 @@
   <link rel="alternate" hreflang="ja" href="protein-response.html">
   <link rel="alternate" hreflang="en" href="protein-response-en.html">
   <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="protein-response.css?v=2">
-  <script defer src="protein-response.js?v=2"></script>
+  <link rel="stylesheet" href="protein-response.css?v=3">
+  <script defer src="protein-response.js?v=3"></script>
 </head>
 <body class="protein-response">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -87,8 +87,17 @@
       <section class="response-similarity" aria-labelledby="response-similarity-title">
         <h2 id="response-similarity-title">Conditions with similar changes</h2>
         <p>Find up to five other conditions whose protein changes were most similar 12 hours after treatment in the same MCF7 study. Select a condition to view its measured counts.</p>
-        <p class="response-similarity-note">For 52 of the 78 conditions, the closest match came from the same measurement group. The measurement setup may have influenced the rankings.</p>
+        <p class="response-similarity-note">When all candidates were included, the closest match came from the same measurement group for 52 of the 78 conditions. The measurement setup may have influenced the rankings.</p>
+        <fieldset id="response-similarity-modes" class="response-similarity-modes" aria-describedby="response-similarity-scope">
+          <legend>Which conditions to compare</legend>
+          <div class="response-similarity-options">
+            <label><input type="radio" name="response-similarity-mode" value="all" checked>All candidates</label>
+            <label><input type="radio" name="response-similarity-mode" value="cross-group">Other measurement groups only</label>
+          </div>
+        </fieldset>
+        <p id="response-similarity-scope">The second option leaves out candidates from the same measurement group as the selected condition. After filtering, the top match still shared the broader “Batch” label with the selected condition in 73 of 78 cases. Both rankings come from the same study and may still reflect shared controls or measurement effects.</p>
         <p id="response-similarity-status" role="status">Loading similar conditions.</p>
+        <p id="response-similarity-comparison" class="response-similarity-comparison" hidden></p>
         <p class="response-similarity-key">R1 and R2 are the first and second replicates. Each arrow runs from the condition you selected to the condition in the list.</p>
         <ol id="response-neighbors" class="response-neighbors" aria-label="Ranked by similarity" hidden></ol>
         <details class="response-similarity-method">
@@ -96,7 +105,8 @@
           <p>We compare replicate 1 of the selected condition with replicate 2 of another condition, then swap the replicates. When both directions share at least 100 protein IDs, we calculate cosine similarity on the log₂ ratios to the control, then average the two scores. Scores range from −1 to 1. A score closer to 1 indicates a more similar pattern of measured changes. Scores are displayed to three decimal places.</p>
           <p>The shared protein count is shown for each direction. Comparisons use only IDs with values in both measurements. Missing values, measurement groups and shared DMSO controls may influence the scores. Mechanism and treatment effect require separate evidence.</p>
           <p>Counting all 77 possible matches for each of the 78 conditions, 304 of 6,006 pairs (5.1%) came from the same measurement group.</p>
-          <p><a href="data/protein-similarity.json">Similarity data for all conditions (JSON)</a></p>
+          <p>Across all 5,702 comparisons between measurement groups, 1,760 paired conditions with the same “Batch” label in Supplementary Table S1.</p>
+          <p class="response-links"><a href="data/protein-similarity.json">All-candidate similarity data (JSON)</a><a href="data/protein-similarity-cross-group.json">Other-group similarity data (JSON)</a></p>
         </details>
       </section>
     </section>

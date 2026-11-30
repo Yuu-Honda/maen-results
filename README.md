@@ -1,5 +1,7 @@
 # MAEN — 細胞の変化から、次に調べる候補へ
 
+2026-11-30：MCF7のタンパク質実測画面で、別の測定グループだけに絞った類似候補も確認できます。もとの1位が同じ測定グループだった52条件では、次の候補が繰り上がります。[日本語](https://yuu-honda.github.io/maen-results/protein-response.html) / [English](https://yuu-honda.github.io/maen-results/protein-response-en.html) / [絞り込み後の集計](data/protein-similarity-cross-group.json)
+
 2026-11-27：MCF7の実測画面で、選んだ条件とタンパク質の増減パターンが近かった別条件を最大5件表示します。比較できたタンパク質ID数も確認できます。[日本語](https://yuu-honda.github.io/maen-results/protein-response.html) / [English](https://yuu-honda.github.io/maen-results/protein-response-en.html) / [類似条件の集計](data/protein-similarity.json)
 
 2026-11-22：MCF7に物質を加えた12時間後のタンパク質量を、溶媒だけの対照群と比べる画面を追加しました。78条件を切り替えて増加、減少、測定値の不足などを確認できます。[日本語](https://yuu-honda.github.io/maen-results/protein-response.html) / [English](https://yuu-honda.github.io/maen-results/protein-response-en.html) / [集計データ](data/protein-response.json)
