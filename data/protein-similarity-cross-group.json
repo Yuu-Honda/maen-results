@@ -1,0 +1,2815 @@
+{
+  "schema_version": 1,
+  "min_shared_proteins": 100,
+  "conditions": [
+    {
+      "id": "ABT888 hydrochloride",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Theophylline monohydrate",
+          "similarity": 0.544428,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4936
+        },
+        {
+          "id": "Valproic acid",
+          "similarity": 0.538814,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Entacapone",
+          "similarity": 0.532236,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Aminophylline",
+          "similarity": 0.518408,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Dacogen",
+          "similarity": 0.509833,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        }
+      ]
+    },
+    {
+      "id": "Aminophylline",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "CPI-203",
+          "similarity": 0.582397,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "GSK-525762A",
+          "similarity": 0.539578,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5008
+        },
+        {
+          "id": "ABT888 hydrochloride",
+          "similarity": 0.518408,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "JQ-1",
+          "similarity": 0.515973,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "Dinaciclib",
+          "similarity": 0.514453,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        }
+      ]
+    },
+    {
+      "id": "CPI-203",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Theophylline monohydrate",
+          "similarity": 0.588505,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4936
+        },
+        {
+          "id": "Aminophylline",
+          "similarity": 0.582397,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Valproic acid",
+          "similarity": 0.578418,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Entacapone",
+          "similarity": 0.575514,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Dacogen",
+          "similarity": 0.54238,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        }
+      ]
+    },
+    {
+      "id": "Dacogen",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "CPI-203",
+          "similarity": 0.54238,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "GSK-525762A",
+          "similarity": 0.539431,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5008
+        },
+        {
+          "id": "ABT888 hydrochloride",
+          "similarity": 0.509833,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "JQ-1",
+          "similarity": 0.505253,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "Dinaciclib",
+          "similarity": 0.498495,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        }
+      ]
+    },
+    {
+      "id": "Dinaciclib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Valproic acid",
+          "similarity": 0.541116,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "AT-7519",
+          "similarity": 0.533961,
+          "shared_r1_r2": 4774,
+          "shared_r2_r1": 4791
+        },
+        {
+          "id": "Theophylline monohydrate",
+          "similarity": 0.53353,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4936
+        },
+        {
+          "id": "Entacapone",
+          "similarity": 0.526657,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Aminophylline",
+          "similarity": 0.514453,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        }
+      ]
+    },
+    {
+      "id": "Entacapone",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "CPI-203",
+          "similarity": 0.575514,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "GSK-525762A",
+          "similarity": 0.565877,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5008
+        },
+        {
+          "id": "JQ-1",
+          "similarity": 0.547267,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "ABT888 hydrochloride",
+          "similarity": 0.532236,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "Dinaciclib",
+          "similarity": 0.526657,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        }
+      ]
+    },
+    {
+      "id": "GSK-525762A",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Theophylline monohydrate",
+          "similarity": 0.579203,
+          "shared_r1_r2": 5008,
+          "shared_r2_r1": 4936
+        },
+        {
+          "id": "Valproic acid",
+          "similarity": 0.572427,
+          "shared_r1_r2": 5008,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Entacapone",
+          "similarity": 0.565877,
+          "shared_r1_r2": 5008,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Aminophylline",
+          "similarity": 0.539578,
+          "shared_r1_r2": 5008,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Dacogen",
+          "similarity": 0.539431,
+          "shared_r1_r2": 5008,
+          "shared_r2_r1": 4937
+        }
+      ]
+    },
+    {
+      "id": "JQ-1",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Entacapone",
+          "similarity": 0.547267,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Valproic acid",
+          "similarity": 0.545234,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Theophylline monohydrate",
+          "similarity": 0.53774,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4936
+        },
+        {
+          "id": "Aminophylline",
+          "similarity": 0.515973,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        },
+        {
+          "id": "Dacogen",
+          "similarity": 0.505253,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 4937
+        }
+      ]
+    },
+    {
+      "id": "Theophylline monohydrate",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "CPI-203",
+          "similarity": 0.588505,
+          "shared_r1_r2": 4936,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "GSK-525762A",
+          "similarity": 0.579203,
+          "shared_r1_r2": 4936,
+          "shared_r2_r1": 5008
+        },
+        {
+          "id": "ABT888 hydrochloride",
+          "similarity": 0.544428,
+          "shared_r1_r2": 4936,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "JQ-1",
+          "similarity": 0.53774,
+          "shared_r1_r2": 4936,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "Dinaciclib",
+          "similarity": 0.53353,
+          "shared_r1_r2": 4936,
+          "shared_r2_r1": 5009
+        }
+      ]
+    },
+    {
+      "id": "Valproic acid",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "CPI-203",
+          "similarity": 0.578418,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "GSK-525762A",
+          "similarity": 0.572427,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5008
+        },
+        {
+          "id": "JQ-1",
+          "similarity": 0.545234,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "Dinaciclib",
+          "similarity": 0.541116,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "ABT888 hydrochloride",
+          "similarity": 0.538814,
+          "shared_r1_r2": 4937,
+          "shared_r2_r1": 5009
+        }
+      ]
+    },
+    {
+      "id": "AS605240",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Cisplatin",
+          "similarity": 0.583985,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5247
+        },
+        {
+          "id": "Selisistat",
+          "similarity": 0.574617,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5290
+        },
+        {
+          "id": "AZD7762",
+          "similarity": 0.57433,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5245
+        },
+        {
+          "id": "ZM447439",
+          "similarity": 0.528425,
+          "shared_r1_r2": 5080,
+          "shared_r2_r1": 5246
+        },
+        {
+          "id": "Tubastatin A",
+          "similarity": 0.525342,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5291
+        }
+      ]
+    },
+    {
+      "id": "AT-7519",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Dinaciclib",
+          "similarity": 0.533961,
+          "shared_r1_r2": 4791,
+          "shared_r2_r1": 4774
+        },
+        {
+          "id": "PD-0325901",
+          "similarity": 0.519487,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.511043,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.509792,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "AS605240",
+          "similarity": 0.504651,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        }
+      ]
+    },
+    {
+      "id": "AZD7762",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "PIK-93",
+          "similarity": 0.589011,
+          "shared_r1_r2": 5245,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "PD-0325901",
+          "similarity": 0.581354,
+          "shared_r1_r2": 5245,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "AS605240",
+          "similarity": 0.57433,
+          "shared_r1_r2": 5245,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.564272,
+          "shared_r1_r2": 5243,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "Selisistat",
+          "similarity": 0.555486,
+          "shared_r1_r2": 5010,
+          "shared_r2_r1": 5018
+        }
+      ]
+    },
+    {
+      "id": "CAY10603",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "PXD101",
+          "similarity": 0.619834,
+          "shared_r1_r2": 5017,
+          "shared_r2_r1": 5010
+        },
+        {
+          "id": "PD-0325901",
+          "similarity": 0.512919,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.512104,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "ZM447439",
+          "similarity": 0.508888,
+          "shared_r1_r2": 5017,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.500858,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        }
+      ]
+    },
+    {
+      "id": "Cisplatin",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "PD-0325901",
+          "similarity": 0.602882,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.58904,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "AS605240",
+          "similarity": 0.583985,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "Selisistat",
+          "similarity": 0.576662,
+          "shared_r1_r2": 5010,
+          "shared_r2_r1": 5018
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.574922,
+          "shared_r1_r2": 5245,
+          "shared_r2_r1": 5081
+        }
+      ]
+    },
+    {
+      "id": "MLN4924",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Selisistat",
+          "similarity": 0.51882,
+          "shared_r1_r2": 5010,
+          "shared_r2_r1": 5018
+        },
+        {
+          "id": "AS605240",
+          "similarity": 0.513924,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "PD-0325901",
+          "similarity": 0.511428,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.498475,
+          "shared_r1_r2": 5245,
+          "shared_r2_r1": 5081
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.494466,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5081
+        }
+      ]
+    },
+    {
+      "id": "PD-0325901",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Cisplatin",
+          "similarity": 0.602882,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5247
+        },
+        {
+          "id": "Selisistat",
+          "similarity": 0.591429,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5290
+        },
+        {
+          "id": "AZD7762",
+          "similarity": 0.581354,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5245
+        },
+        {
+          "id": "Tubastatin A",
+          "similarity": 0.562795,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5291
+        },
+        {
+          "id": "ZM447439",
+          "similarity": 0.550716,
+          "shared_r1_r2": 5080,
+          "shared_r2_r1": 5246
+        }
+      ]
+    },
+    {
+      "id": "PIK-93",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Cisplatin",
+          "similarity": 0.58904,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5247
+        },
+        {
+          "id": "AZD7762",
+          "similarity": 0.589011,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5245
+        },
+        {
+          "id": "Selisistat",
+          "similarity": 0.580268,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5290
+        },
+        {
+          "id": "ZM447439",
+          "similarity": 0.542511,
+          "shared_r1_r2": 5080,
+          "shared_r2_r1": 5246
+        },
+        {
+          "id": "Tubastatin A",
+          "similarity": 0.539174,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5291
+        }
+      ]
+    },
+    {
+      "id": "PXD101",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "CAY10603",
+          "similarity": 0.619834,
+          "shared_r1_r2": 5010,
+          "shared_r2_r1": 5017
+        },
+        {
+          "id": "PD-0325901",
+          "similarity": 0.483654,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5080
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.483504,
+          "shared_r1_r2": 5245,
+          "shared_r2_r1": 5080
+        },
+        {
+          "id": "Selisistat",
+          "similarity": 0.47104,
+          "shared_r1_r2": 5010,
+          "shared_r2_r1": 5017
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.469886,
+          "shared_r1_r2": 5247,
+          "shared_r2_r1": 5080
+        }
+      ]
+    },
+    {
+      "id": "Refametinib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Selisistat",
+          "similarity": 0.585683,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5289
+        },
+        {
+          "id": "Cisplatin",
+          "similarity": 0.574922,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5245
+        },
+        {
+          "id": "AZD7762",
+          "similarity": 0.564272,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5243
+        },
+        {
+          "id": "ZM447439",
+          "similarity": 0.557108,
+          "shared_r1_r2": 5080,
+          "shared_r2_r1": 5244
+        },
+        {
+          "id": "Tubastatin A",
+          "similarity": 0.546541,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5290
+        }
+      ]
+    },
+    {
+      "id": "RO-3306",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "AS605240",
+          "similarity": 0.509365,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "PD-0325901",
+          "similarity": 0.500388,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "ZM447439",
+          "similarity": 0.498784,
+          "shared_r1_r2": 5017,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "Cisplatin",
+          "similarity": 0.493131,
+          "shared_r1_r2": 5018,
+          "shared_r2_r1": 5010
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.48994,
+          "shared_r1_r2": 5289,
+          "shared_r2_r1": 5000
+        }
+      ]
+    },
+    {
+      "id": "Selisistat",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "PD-0325901",
+          "similarity": 0.591429,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.585683,
+          "shared_r1_r2": 5289,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.580268,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "Cisplatin",
+          "similarity": 0.576662,
+          "shared_r1_r2": 5018,
+          "shared_r2_r1": 5010
+        },
+        {
+          "id": "AS605240",
+          "similarity": 0.574617,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        }
+      ]
+    },
+    {
+      "id": "Tubastatin A",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "PD-0325901",
+          "similarity": 0.562795,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "Cisplatin",
+          "similarity": 0.556886,
+          "shared_r1_r2": 5018,
+          "shared_r2_r1": 5010
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.546541,
+          "shared_r1_r2": 5290,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.539174,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        },
+        {
+          "id": "AS605240",
+          "similarity": 0.525342,
+          "shared_r1_r2": 5291,
+          "shared_r2_r1": 5000
+        }
+      ]
+    },
+    {
+      "id": "ZM447439",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Selisistat",
+          "similarity": 0.560158,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 5017
+        },
+        {
+          "id": "Refametinib",
+          "similarity": 0.557108,
+          "shared_r1_r2": 5244,
+          "shared_r2_r1": 5080
+        },
+        {
+          "id": "PD-0325901",
+          "similarity": 0.550716,
+          "shared_r1_r2": 5246,
+          "shared_r2_r1": 5080
+        },
+        {
+          "id": "PIK-93",
+          "similarity": 0.542511,
+          "shared_r1_r2": 5246,
+          "shared_r2_r1": 5080
+        },
+        {
+          "id": "AS605240",
+          "similarity": 0.528425,
+          "shared_r1_r2": 5246,
+          "shared_r2_r1": 5080
+        }
+      ]
+    },
+    {
+      "id": "ZSTK474",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Cisplatin",
+          "similarity": 0.564767,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5247
+        },
+        {
+          "id": "AZD7762",
+          "similarity": 0.54646,
+          "shared_r1_r2": 5081,
+          "shared_r2_r1": 5245
+        },
+        {
+          "id": "Selisistat",
+          "similarity": 0.523426,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5290
+        },
+        {
+          "id": "Tubastatin A",
+          "similarity": 0.498829,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5291
+        },
+        {
+          "id": "AT-7519",
+          "similarity": 0.493561,
+          "shared_r1_r2": 5000,
+          "shared_r2_r1": 5291
+        }
+      ]
+    },
+    {
+      "id": "AS601245",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "Erlotinib",
+          "similarity": 0.676688,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.673772,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Axitinib",
+          "similarity": 0.668944,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.659593,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "BMS-754807",
+          "similarity": 0.644435,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        }
+      ]
+    },
+    {
+      "id": "Axitinib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Bosutinib",
+          "similarity": 0.682186,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "VX-702",
+          "similarity": 0.679531,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "PLX4720",
+          "similarity": 0.675549,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "AS601245",
+          "similarity": 0.668944,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "XAV939",
+          "similarity": 0.599223,
+          "shared_r1_r2": 4524,
+          "shared_r2_r1": 4707
+        }
+      ]
+    },
+    {
+      "id": "BMS-754807",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "VX-702",
+          "similarity": 0.658178,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "AS601245",
+          "similarity": 0.644435,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "PLX4720",
+          "similarity": 0.642088,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "Bosutinib",
+          "similarity": 0.627892,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "Docetaxel",
+          "similarity": 0.573352,
+          "shared_r1_r2": 4524,
+          "shared_r2_r1": 4706
+        }
+      ]
+    },
+    {
+      "id": "Bosutinib",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "Erlotinib",
+          "similarity": 0.693,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.691395,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Axitinib",
+          "similarity": 0.682186,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.672354,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "BMS-754807",
+          "similarity": 0.627892,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        }
+      ]
+    },
+    {
+      "id": "Erlotinib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "VX-702",
+          "similarity": 0.704552,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "Bosutinib",
+          "similarity": 0.693,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "PLX4720",
+          "similarity": 0.684302,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "AS601245",
+          "similarity": 0.676688,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "XAV939",
+          "similarity": 0.620404,
+          "shared_r1_r2": 4524,
+          "shared_r2_r1": 4707
+        }
+      ]
+    },
+    {
+      "id": "Lapatinib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "VX-702",
+          "similarity": 0.70022,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "Bosutinib",
+          "similarity": 0.691395,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "AS601245",
+          "similarity": 0.673772,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "PLX4720",
+          "similarity": 0.669994,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "Docetaxel",
+          "similarity": 0.624789,
+          "shared_r1_r2": 4524,
+          "shared_r2_r1": 4706
+        }
+      ]
+    },
+    {
+      "id": "Pazopanib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "VX-702",
+          "similarity": 0.673112,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "Bosutinib",
+          "similarity": 0.672354,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "PLX4720",
+          "similarity": 0.662527,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "AS601245",
+          "similarity": 0.659593,
+          "shared_r1_r2": 4479,
+          "shared_r2_r1": 4638
+        },
+        {
+          "id": "Metformin_8000",
+          "similarity": 0.608751,
+          "shared_r1_r2": 4487,
+          "shared_r2_r1": 4248
+        }
+      ]
+    },
+    {
+      "id": "PLX4720",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "Erlotinib",
+          "similarity": 0.684302,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Axitinib",
+          "similarity": 0.675549,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.669994,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.662527,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "BMS-754807",
+          "similarity": 0.642088,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        }
+      ]
+    },
+    {
+      "id": "VX-702",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "Erlotinib",
+          "similarity": 0.704552,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.70022,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Axitinib",
+          "similarity": 0.679531,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.673112,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        },
+        {
+          "id": "BMS-754807",
+          "similarity": 0.658178,
+          "shared_r1_r2": 4638,
+          "shared_r2_r1": 4479
+        }
+      ]
+    },
+    {
+      "id": "Alectinib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Metformin_100",
+          "similarity": 0.718663,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_1000",
+          "similarity": 0.714362,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_500",
+          "similarity": 0.708939,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_50",
+          "similarity": 0.700971,
+          "shared_r1_r2": 4801,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_8000",
+          "similarity": 0.697898,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        }
+      ]
+    },
+    {
+      "id": "CUDC-101",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Metformin_1000",
+          "similarity": 0.683554,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_100",
+          "similarity": 0.681821,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_50",
+          "similarity": 0.677563,
+          "shared_r1_r2": 4801,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_8000",
+          "similarity": 0.674095,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_500",
+          "similarity": 0.61252,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        }
+      ]
+    },
+    {
+      "id": "Docetaxel",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Metformin_50",
+          "similarity": 0.722028,
+          "shared_r1_r2": 4801,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_1000",
+          "similarity": 0.718504,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_100",
+          "similarity": 0.716022,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_8000",
+          "similarity": 0.695744,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_500",
+          "similarity": 0.670348,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4389
+        }
+      ]
+    },
+    {
+      "id": "Metformin_100",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "XAV939",
+          "similarity": 0.720401,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "Alectinib",
+          "similarity": 0.718663,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "Docetaxel",
+          "similarity": 0.716022,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "CUDC-101",
+          "similarity": 0.681821,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "Nutlin-3a",
+          "similarity": 0.668495,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        }
+      ]
+    },
+    {
+      "id": "Metformin_1000",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "XAV939",
+          "similarity": 0.72387,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "Docetaxel",
+          "similarity": 0.718504,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "Alectinib",
+          "similarity": 0.714362,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "CUDC-101",
+          "similarity": 0.683554,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "Nutlin-3a",
+          "similarity": 0.663877,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        }
+      ]
+    },
+    {
+      "id": "Metformin_50",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Docetaxel",
+          "similarity": 0.722028,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4801
+        },
+        {
+          "id": "XAV939",
+          "similarity": 0.717906,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4801
+        },
+        {
+          "id": "Alectinib",
+          "similarity": 0.700971,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4801
+        },
+        {
+          "id": "CUDC-101",
+          "similarity": 0.677563,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4801
+        },
+        {
+          "id": "Nutlin-3a",
+          "similarity": 0.657543,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4801
+        }
+      ]
+    },
+    {
+      "id": "Metformin_500",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Nutlin-3a",
+          "similarity": 0.712615,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "Alectinib",
+          "similarity": 0.708939,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "Docetaxel",
+          "similarity": 0.670348,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "XAV939",
+          "similarity": 0.656804,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        },
+        {
+          "id": "CUDC-101",
+          "similarity": 0.61252,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4803
+        }
+      ]
+    },
+    {
+      "id": "Metformin_8000",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "XAV939",
+          "similarity": 0.705491,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "Alectinib",
+          "similarity": 0.697898,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "Docetaxel",
+          "similarity": 0.695744,
+          "shared_r1_r2": 4389,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "CUDC-101",
+          "similarity": 0.674095,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        },
+        {
+          "id": "Nutlin-3a",
+          "similarity": 0.636908,
+          "shared_r1_r2": 4390,
+          "shared_r2_r1": 4802
+        }
+      ]
+    },
+    {
+      "id": "Nutlin-3a",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Metformin_500",
+          "similarity": 0.712615,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_100",
+          "similarity": 0.668495,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_1000",
+          "similarity": 0.663877,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_50",
+          "similarity": 0.657543,
+          "shared_r1_r2": 4801,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_8000",
+          "similarity": 0.636908,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        }
+      ]
+    },
+    {
+      "id": "XAV939",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Metformin_1000",
+          "similarity": 0.72387,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_100",
+          "similarity": 0.720401,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_50",
+          "similarity": 0.717906,
+          "shared_r1_r2": 4801,
+          "shared_r2_r1": 4389
+        },
+        {
+          "id": "Metformin_8000",
+          "similarity": 0.705491,
+          "shared_r1_r2": 4802,
+          "shared_r2_r1": 4390
+        },
+        {
+          "id": "Metformin_500",
+          "similarity": 0.656804,
+          "shared_r1_r2": 4803,
+          "shared_r2_r1": 4390
+        }
+      ]
+    },
+    {
+      "id": "5-FU",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "VX-702",
+          "similarity": 0.515475,
+          "shared_r1_r2": 4678,
+          "shared_r2_r1": 4567
+        },
+        {
+          "id": "Erlotinib",
+          "similarity": 0.50449,
+          "shared_r1_r2": 4761,
+          "shared_r2_r1": 4464
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.496999,
+          "shared_r1_r2": 4761,
+          "shared_r2_r1": 4464
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.491776,
+          "shared_r1_r2": 4761,
+          "shared_r2_r1": 4464
+        },
+        {
+          "id": "AS601245",
+          "similarity": 0.488987,
+          "shared_r1_r2": 4678,
+          "shared_r2_r1": 4567
+        }
+      ]
+    },
+    {
+      "id": "Actinomycin-D",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Triptolide",
+          "similarity": 0.597772,
+          "shared_r1_r2": 5164,
+          "shared_r2_r1": 5075
+        },
+        {
+          "id": "Topotecan",
+          "similarity": 0.535502,
+          "shared_r1_r2": 4957,
+          "shared_r2_r1": 4978
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.448215,
+          "shared_r1_r2": 5133,
+          "shared_r2_r1": 5155
+        },
+        {
+          "id": "Celastrol",
+          "similarity": 0.427495,
+          "shared_r1_r2": 5164,
+          "shared_r2_r1": 5075
+        },
+        {
+          "id": "INCB018424",
+          "similarity": 0.42195,
+          "shared_r1_r2": 5135,
+          "shared_r2_r1": 5156
+        }
+      ]
+    },
+    {
+      "id": "Bortezomib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.49383,
+          "shared_r1_r2": 5077,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Pemetrexed",
+          "similarity": 0.486799,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Ixabepilone",
+          "similarity": 0.463989,
+          "shared_r1_r2": 5077,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.458756,
+          "shared_r1_r2": 5077,
+          "shared_r2_r1": 5164
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.379216,
+          "shared_r1_r2": 4954,
+          "shared_r2_r1": 5068
+        }
+      ]
+    },
+    {
+      "id": "Camptothecin",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.484321,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4968
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.482671,
+          "shared_r1_r2": 4977,
+          "shared_r2_r1": 4968
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.479511,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4969
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.464948,
+          "shared_r1_r2": 4979,
+          "shared_r2_r1": 4957
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.454087,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4969
+        }
+      ]
+    },
+    {
+      "id": "Capecitabine",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Erlotinib",
+          "similarity": 0.49824,
+          "shared_r1_r2": 4760,
+          "shared_r2_r1": 4465
+        },
+        {
+          "id": "VX-702",
+          "similarity": 0.495651,
+          "shared_r1_r2": 4677,
+          "shared_r2_r1": 4569
+        },
+        {
+          "id": "Axitinib",
+          "similarity": 0.48459,
+          "shared_r1_r2": 4760,
+          "shared_r2_r1": 4465
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.484181,
+          "shared_r1_r2": 4760,
+          "shared_r2_r1": 4465
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.480529,
+          "shared_r1_r2": 4760,
+          "shared_r2_r1": 4465
+        }
+      ]
+    },
+    {
+      "id": "Carfilzomib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.469346,
+          "shared_r1_r2": 5077,
+          "shared_r2_r1": 5162
+        },
+        {
+          "id": "Pemetrexed",
+          "similarity": 0.461939,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5162
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.452948,
+          "shared_r1_r2": 5077,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Ixabepilone",
+          "similarity": 0.446634,
+          "shared_r1_r2": 5077,
+          "shared_r2_r1": 5162
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.38055,
+          "shared_r1_r2": 4954,
+          "shared_r2_r1": 5068
+        }
+      ]
+    },
+    {
+      "id": "Carmustine",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "VX-702",
+          "similarity": 0.48611,
+          "shared_r1_r2": 4678,
+          "shared_r2_r1": 4567
+        },
+        {
+          "id": "Erlotinib",
+          "similarity": 0.483731,
+          "shared_r1_r2": 4761,
+          "shared_r2_r1": 4463
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.46959,
+          "shared_r1_r2": 4761,
+          "shared_r2_r1": 4463
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.468618,
+          "shared_r1_r2": 4761,
+          "shared_r2_r1": 4463
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.466013,
+          "shared_r1_r2": 5150,
+          "shared_r2_r1": 5010
+        }
+      ]
+    },
+    {
+      "id": "CC-122",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.463465,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.457432,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4694
+        },
+        {
+          "id": "INCB018424",
+          "similarity": 0.451175,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.437237,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4694
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.434753,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4694
+        }
+      ]
+    },
+    {
+      "id": "CC-885",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "INCB018424",
+          "similarity": 0.533302,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.482523,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.473269,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4694
+        },
+        {
+          "id": "Paclitaxel",
+          "similarity": 0.461277,
+          "shared_r1_r2": 4922,
+          "shared_r2_r1": 4686
+        },
+        {
+          "id": "Vinblastine",
+          "similarity": 0.434832,
+          "shared_r1_r2": 4921,
+          "shared_r2_r1": 4686
+        }
+      ]
+    },
+    {
+      "id": "Celastrol",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.459236,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Ixabepilone",
+          "similarity": 0.459148,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Pemetrexed",
+          "similarity": 0.437392,
+          "shared_r1_r2": 5075,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Actinomycin-D",
+          "similarity": 0.427495,
+          "shared_r1_r2": 5075,
+          "shared_r2_r1": 5164
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.425792,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5164
+        }
+      ]
+    },
+    {
+      "id": "Colchicine",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "Ixabepilone",
+          "similarity": 0.449467,
+          "shared_r1_r2": 5102,
+          "shared_r2_r1": 5231
+        },
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.409186,
+          "shared_r1_r2": 5102,
+          "shared_r2_r1": 5232
+        },
+        {
+          "id": "Pemetrexed",
+          "similarity": 0.405263,
+          "shared_r1_r2": 5101,
+          "shared_r2_r1": 5232
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.364386,
+          "shared_r1_r2": 5102,
+          "shared_r2_r1": 5233
+        },
+        {
+          "id": "Bortezomib",
+          "similarity": 0.354876,
+          "shared_r1_r2": 5094,
+          "shared_r2_r1": 5028
+        }
+      ]
+    },
+    {
+      "id": "CPT-11",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.497068,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4968
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.488048,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4969
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.473761,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4969
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.465368,
+          "shared_r1_r2": 4977,
+          "shared_r2_r1": 4968
+        },
+        {
+          "id": "Pemetrexed",
+          "similarity": 0.46006,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4958
+        }
+      ]
+    },
+    {
+      "id": "Crizotinib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Etoposide",
+          "similarity": 0.513054,
+          "shared_r1_r2": 4965,
+          "shared_r2_r1": 4977
+        },
+        {
+          "id": "Lenalidomide",
+          "similarity": 0.499316,
+          "shared_r1_r2": 4692,
+          "shared_r2_r1": 4845
+        },
+        {
+          "id": "CPT-11",
+          "similarity": 0.497068,
+          "shared_r1_r2": 4968,
+          "shared_r2_r1": 4978
+        },
+        {
+          "id": "Topotecan",
+          "similarity": 0.495175,
+          "shared_r1_r2": 4967,
+          "shared_r2_r1": 4976
+        },
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.493867,
+          "shared_r1_r2": 5157,
+          "shared_r2_r1": 5132
+        }
+      ]
+    },
+    {
+      "id": "Cyclophosphamide",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Erlotinib",
+          "similarity": 0.464994,
+          "shared_r1_r2": 4762,
+          "shared_r2_r1": 4462
+        },
+        {
+          "id": "VX-702",
+          "similarity": 0.464008,
+          "shared_r1_r2": 4678,
+          "shared_r2_r1": 4566
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.449628,
+          "shared_r1_r2": 4762,
+          "shared_r2_r1": 4462
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.447645,
+          "shared_r1_r2": 4762,
+          "shared_r2_r1": 4462
+        },
+        {
+          "id": "Axitinib",
+          "similarity": 0.446693,
+          "shared_r1_r2": 4762,
+          "shared_r2_r1": 4462
+        }
+      ]
+    },
+    {
+      "id": "Daunorubicin",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Etoposide",
+          "similarity": 0.470274,
+          "shared_r1_r2": 4955,
+          "shared_r2_r1": 4978
+        },
+        {
+          "id": "Camptothecin",
+          "similarity": 0.464948,
+          "shared_r1_r2": 4957,
+          "shared_r2_r1": 4979
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.459786,
+          "shared_r1_r2": 5133,
+          "shared_r2_r1": 5157
+        },
+        {
+          "id": "Bortezomib",
+          "similarity": 0.458756,
+          "shared_r1_r2": 5164,
+          "shared_r2_r1": 5077
+        },
+        {
+          "id": "CPT-11",
+          "similarity": 0.454685,
+          "shared_r1_r2": 4958,
+          "shared_r2_r1": 4979
+        }
+      ]
+    },
+    {
+      "id": "Etoposide",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.513054,
+          "shared_r1_r2": 4977,
+          "shared_r2_r1": 4965
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.505883,
+          "shared_r1_r2": 4977,
+          "shared_r2_r1": 4966
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.489761,
+          "shared_r1_r2": 4976,
+          "shared_r2_r1": 4965
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.482798,
+          "shared_r1_r2": 4977,
+          "shared_r2_r1": 4966
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.470274,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4955
+        }
+      ]
+    },
+    {
+      "id": "Geldanamycin",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.462205,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4968
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.45782,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4969
+        },
+        {
+          "id": "INCB018424",
+          "similarity": 0.457591,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4969
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.448142,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4969
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.440222,
+          "shared_r1_r2": 4977,
+          "shared_r2_r1": 4968
+        }
+      ]
+    },
+    {
+      "id": "Imatinib",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Etoposide",
+          "similarity": 0.482798,
+          "shared_r1_r2": 4966,
+          "shared_r2_r1": 4977
+        },
+        {
+          "id": "CPT-11",
+          "similarity": 0.473761,
+          "shared_r1_r2": 4969,
+          "shared_r2_r1": 4978
+        },
+        {
+          "id": "Lenalidomide",
+          "similarity": 0.471147,
+          "shared_r1_r2": 4693,
+          "shared_r2_r1": 4845
+        },
+        {
+          "id": "Pomalidomide",
+          "similarity": 0.46953,
+          "shared_r1_r2": 4693,
+          "shared_r2_r1": 4846
+        },
+        {
+          "id": "Capecitabine",
+          "similarity": 0.466845,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 5152
+        }
+      ]
+    },
+    {
+      "id": "INCB018424",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "CC-885",
+          "similarity": 0.533302,
+          "shared_r1_r2": 4693,
+          "shared_r2_r1": 4846
+        },
+        {
+          "id": "Topotecan",
+          "similarity": 0.469311,
+          "shared_r1_r2": 4968,
+          "shared_r2_r1": 4976
+        },
+        {
+          "id": "Thalidomide",
+          "similarity": 0.468862,
+          "shared_r1_r2": 4693,
+          "shared_r2_r1": 4845
+        },
+        {
+          "id": "Capecitabine",
+          "similarity": 0.466814,
+          "shared_r1_r2": 5009,
+          "shared_r2_r1": 5151
+        },
+        {
+          "id": "Pomalidomide",
+          "similarity": 0.463532,
+          "shared_r1_r2": 4692,
+          "shared_r2_r1": 4846
+        }
+      ]
+    },
+    {
+      "id": "Ixabepilone",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.47667,
+          "shared_r1_r2": 5131,
+          "shared_r2_r1": 5157
+        },
+        {
+          "id": "Triptolide",
+          "similarity": 0.465275,
+          "shared_r1_r2": 5163,
+          "shared_r2_r1": 5076
+        },
+        {
+          "id": "Bortezomib",
+          "similarity": 0.463989,
+          "shared_r1_r2": 5163,
+          "shared_r2_r1": 5077
+        },
+        {
+          "id": "Celastrol",
+          "similarity": 0.459148,
+          "shared_r1_r2": 5163,
+          "shared_r2_r1": 5076
+        },
+        {
+          "id": "Colchicine",
+          "similarity": 0.449467,
+          "shared_r1_r2": 5231,
+          "shared_r2_r1": 5102
+        }
+      ]
+    },
+    {
+      "id": "Lenalidomide",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.499316,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4692
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.492086,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.471147,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "INCB018424",
+          "similarity": 0.46228,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4692
+        },
+        {
+          "id": "Paclitaxel",
+          "similarity": 0.447787,
+          "shared_r1_r2": 4921,
+          "shared_r2_r1": 4685
+        }
+      ]
+    },
+    {
+      "id": "LY2835219",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Etoposide",
+          "similarity": 0.505883,
+          "shared_r1_r2": 4966,
+          "shared_r2_r1": 4977
+        },
+        {
+          "id": "Topotecan",
+          "similarity": 0.492115,
+          "shared_r1_r2": 4968,
+          "shared_r2_r1": 4976
+        },
+        {
+          "id": "Lenalidomide",
+          "similarity": 0.492086,
+          "shared_r1_r2": 4693,
+          "shared_r2_r1": 4845
+        },
+        {
+          "id": "CPT-11",
+          "similarity": 0.488048,
+          "shared_r1_r2": 4969,
+          "shared_r2_r1": 4978
+        },
+        {
+          "id": "Pomalidomide",
+          "similarity": 0.484073,
+          "shared_r1_r2": 4693,
+          "shared_r2_r1": 4846
+        }
+      ]
+    },
+    {
+      "id": "MG132",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.384293,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Pemetrexed",
+          "similarity": 0.375239,
+          "shared_r1_r2": 5075,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.355059,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5164
+        },
+        {
+          "id": "CPT-11",
+          "similarity": 0.339418,
+          "shared_r1_r2": 4875,
+          "shared_r2_r1": 4954
+        },
+        {
+          "id": "Ixabepilone",
+          "similarity": 0.338363,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5163
+        }
+      ]
+    },
+    {
+      "id": "Mitomycin C",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.493867,
+          "shared_r1_r2": 5132,
+          "shared_r2_r1": 5157
+        },
+        {
+          "id": "Bortezomib",
+          "similarity": 0.49383,
+          "shared_r1_r2": 5163,
+          "shared_r2_r1": 5077
+        },
+        {
+          "id": "Carfilzomib",
+          "similarity": 0.469346,
+          "shared_r1_r2": 5162,
+          "shared_r2_r1": 5077
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.464396,
+          "shared_r1_r2": 5132,
+          "shared_r2_r1": 5157
+        },
+        {
+          "id": "Triptolide",
+          "similarity": 0.46352,
+          "shared_r1_r2": 5163,
+          "shared_r2_r1": 5076
+        }
+      ]
+    },
+    {
+      "id": "Paclitaxel",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "CC-885",
+          "similarity": 0.461277,
+          "shared_r1_r2": 4686,
+          "shared_r2_r1": 4922
+        },
+        {
+          "id": "Lenalidomide",
+          "similarity": 0.447787,
+          "shared_r1_r2": 4685,
+          "shared_r2_r1": 4921
+        },
+        {
+          "id": "Thalidomide",
+          "similarity": 0.441438,
+          "shared_r1_r2": 4686,
+          "shared_r2_r1": 4922
+        },
+        {
+          "id": "Pomalidomide",
+          "similarity": 0.439696,
+          "shared_r1_r2": 4685,
+          "shared_r2_r1": 4923
+        },
+        {
+          "id": "INCB018424",
+          "similarity": 0.425921,
+          "shared_r1_r2": 5058,
+          "shared_r2_r1": 5166
+        }
+      ]
+    },
+    {
+      "id": "Pemetrexed",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Bortezomib",
+          "similarity": 0.486799,
+          "shared_r1_r2": 5163,
+          "shared_r2_r1": 5076
+        },
+        {
+          "id": "Carfilzomib",
+          "similarity": 0.461939,
+          "shared_r1_r2": 5162,
+          "shared_r2_r1": 5076
+        },
+        {
+          "id": "Etoposide",
+          "similarity": 0.460365,
+          "shared_r1_r2": 4955,
+          "shared_r2_r1": 4977
+        },
+        {
+          "id": "CPT-11",
+          "similarity": 0.46006,
+          "shared_r1_r2": 4958,
+          "shared_r2_r1": 4978
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.457841,
+          "shared_r1_r2": 5132,
+          "shared_r2_r1": 5156
+        }
+      ]
+    },
+    {
+      "id": "Pomalidomide",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "LY2835219",
+          "similarity": 0.484073,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.48172,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4692
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.46953,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "INCB018424",
+          "similarity": 0.463532,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4692
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.441328,
+          "shared_r1_r2": 4846,
+          "shared_r2_r1": 4693
+        }
+      ]
+    },
+    {
+      "id": "SAHA",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Etoposide",
+          "similarity": 0.489761,
+          "shared_r1_r2": 4965,
+          "shared_r2_r1": 4976
+        },
+        {
+          "id": "Camptothecin",
+          "similarity": 0.482671,
+          "shared_r1_r2": 4968,
+          "shared_r2_r1": 4977
+        },
+        {
+          "id": "Topotecan",
+          "similarity": 0.471893,
+          "shared_r1_r2": 4967,
+          "shared_r2_r1": 4975
+        },
+        {
+          "id": "CPT-11",
+          "similarity": 0.465368,
+          "shared_r1_r2": 4968,
+          "shared_r2_r1": 4977
+        },
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.464396,
+          "shared_r1_r2": 5157,
+          "shared_r2_r1": 5132
+        }
+      ]
+    },
+    {
+      "id": "Temozolomide",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "VX-702",
+          "similarity": 0.474219,
+          "shared_r1_r2": 4678,
+          "shared_r2_r1": 4566
+        },
+        {
+          "id": "Erlotinib",
+          "similarity": 0.465527,
+          "shared_r1_r2": 4762,
+          "shared_r2_r1": 4463
+        },
+        {
+          "id": "Lapatinib",
+          "similarity": 0.455791,
+          "shared_r1_r2": 4762,
+          "shared_r2_r1": 4463
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.453467,
+          "shared_r1_r2": 5150,
+          "shared_r2_r1": 5009
+        },
+        {
+          "id": "Pazopanib",
+          "similarity": 0.450531,
+          "shared_r1_r2": 4762,
+          "shared_r2_r1": 4463
+        }
+      ]
+    },
+    {
+      "id": "Thalidomide",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Crizotinib",
+          "similarity": 0.478203,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.469156,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4694
+        },
+        {
+          "id": "INCB018424",
+          "similarity": 0.468862,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4693
+        },
+        {
+          "id": "Imatinib",
+          "similarity": 0.459524,
+          "shared_r1_r2": 4845,
+          "shared_r2_r1": 4694
+        },
+        {
+          "id": "Paclitaxel",
+          "similarity": 0.441438,
+          "shared_r1_r2": 4922,
+          "shared_r2_r1": 4686
+        }
+      ]
+    },
+    {
+      "id": "Topotecan",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Actinomycin-D",
+          "similarity": 0.535502,
+          "shared_r1_r2": 4978,
+          "shared_r2_r1": 4957
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.495175,
+          "shared_r1_r2": 4976,
+          "shared_r2_r1": 4967
+        },
+        {
+          "id": "LY2835219",
+          "similarity": 0.492115,
+          "shared_r1_r2": 4976,
+          "shared_r2_r1": 4968
+        },
+        {
+          "id": "Triptolide",
+          "similarity": 0.486076,
+          "shared_r1_r2": 4952,
+          "shared_r2_r1": 4874
+        },
+        {
+          "id": "SAHA",
+          "similarity": 0.471893,
+          "shared_r1_r2": 4975,
+          "shared_r2_r1": 4967
+        }
+      ]
+    },
+    {
+      "id": "Triptolide",
+      "eligible_candidates": 73,
+      "neighbors": [
+        {
+          "id": "Actinomycin-D",
+          "similarity": 0.597772,
+          "shared_r1_r2": 5075,
+          "shared_r2_r1": 5164
+        },
+        {
+          "id": "Topotecan",
+          "similarity": 0.486076,
+          "shared_r1_r2": 4874,
+          "shared_r2_r1": 4952
+        },
+        {
+          "id": "Ixabepilone",
+          "similarity": 0.465275,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.46352,
+          "shared_r1_r2": 5076,
+          "shared_r2_r1": 5163
+        },
+        {
+          "id": "Crizotinib",
+          "similarity": 0.462317,
+          "shared_r1_r2": 4954,
+          "shared_r2_r1": 5068
+        }
+      ]
+    },
+    {
+      "id": "Vinblastine",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "Lenalidomide",
+          "similarity": 0.438316,
+          "shared_r1_r2": 4685,
+          "shared_r2_r1": 4920
+        },
+        {
+          "id": "Thalidomide",
+          "similarity": 0.435595,
+          "shared_r1_r2": 4686,
+          "shared_r2_r1": 4921
+        },
+        {
+          "id": "CC-885",
+          "similarity": 0.434832,
+          "shared_r1_r2": 4686,
+          "shared_r2_r1": 4921
+        },
+        {
+          "id": "Pomalidomide",
+          "similarity": 0.432722,
+          "shared_r1_r2": 4685,
+          "shared_r2_r1": 4922
+        },
+        {
+          "id": "CC-122",
+          "similarity": 0.404542,
+          "shared_r1_r2": 4686,
+          "shared_r2_r1": 4922
+        }
+      ]
+    },
+    {
+      "id": "Vincristine",
+      "eligible_candidates": 74,
+      "neighbors": [
+        {
+          "id": "Ixabepilone",
+          "similarity": 0.442199,
+          "shared_r1_r2": 5102,
+          "shared_r2_r1": 5230
+        },
+        {
+          "id": "Mitomycin C",
+          "similarity": 0.392402,
+          "shared_r1_r2": 5102,
+          "shared_r2_r1": 5231
+        },
+        {
+          "id": "Pemetrexed",
+          "similarity": 0.386884,
+          "shared_r1_r2": 5101,
+          "shared_r2_r1": 5231
+        },
+        {
+          "id": "Etoposide",
+          "similarity": 0.354479,
+          "shared_r1_r2": 4922,
+          "shared_r2_r1": 4983
+        },
+        {
+          "id": "Daunorubicin",
+          "similarity": 0.347509,
+          "shared_r1_r2": 5102,
+          "shared_r2_r1": 5232
+        }
+      ]
+    }
+  ],
+  "candidate_scope": "different-tmt-group"
+}

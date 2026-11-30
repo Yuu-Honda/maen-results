@@ -141,9 +141,53 @@ html[lang="en"] .response-hero h1 {
   padding-inline-start: 0.875rem;
 }
 
+.response-similarity-modes {
+  min-inline-size: 0;
+  margin: 1.5rem 0 0.5rem;
+  padding: 0;
+  border: 0;
+}
+
+.response-similarity-modes legend {
+  padding: 0;
+  font-weight: 700;
+}
+
+.response-similarity-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem 0.5rem;
+}
+
+.response-similarity-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+  padding: 0.25rem 0.75rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0.375rem;
+  cursor: pointer;
+  line-height: 1.45;
+}
+
+.response-similarity-options input {
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin: 0;
+  accent-color: var(--teal);
+}
+
+#response-similarity-scope,
 .response-similarity-key {
   color: var(--muted);
   font-size: 0.875rem;
+}
+
+.response-similarity-comparison {
+  font-weight: 700;
 }
 
 .response-neighbors {

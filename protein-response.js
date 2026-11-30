@@ -6,8 +6,14 @@
   const selected = document.getElementById("response-selected");
   const loading = document.getElementById("response-loading");
   const error = document.getElementById("response-error");
+  const similarityModes = document.getElementById("response-similarity-modes");
   const similarityStatus = document.getElementById("response-similarity-status");
+  const similarityComparison = document.getElementById("response-similarity-comparison");
   const neighborList = document.getElementById("response-neighbors");
+  const similaritySources = [
+    { mode: "all", path: "data/protein-similarity.json" },
+    { mode: "cross-group", path: "data/protein-similarity-cross-group.json", scope: "different-tmt-group" },
+  ];
   const lang = document.documentElement.lang;
   const isJapanese = lang === "ja";
   const formatNumber = new Intl.NumberFormat(lang);
@@ -108,10 +114,12 @@
     neighborList.hidden = false;
   }
 
-  async function loadSimilarities(conditions) {
-    const result = await fetch("data/protein-similarity.json");
+  async function loadSimilarities(source, conditions) {
+    const result = await fetch(source.path);
     if (!result.ok) throw new Error("Similarity data unavailable");
-    return similarityIndex(await result.json(), conditions);
+    const data = await result.json();
+    if (data?.candidate_scope !== source.scope) throw new Error("Unexpected comparison scope");
+    return similarityIndex(data, conditions);
   }
 
   async function load() {
@@ -133,7 +141,7 @@
       select.replaceChildren(...data.conditions.map((condition) =>
         new Option(`${condition.name} · ${condition.dose}`, condition.id)
       ));
-      let similarities;
+      const similarities = new Map();
 
       function render() {
         const condition = conditions.get(select.value);
@@ -150,8 +158,50 @@
         renderNeighbors();
       }
 
+      function activeMode() {
+        return similarityModes.querySelector("input:checked").value;
+      }
+
+      function renderComparison() {
+        const allLeader = similarities.get("all")?.get(select.value).neighbors[0];
+        const crossGroupLeader = similarities.get("cross-group")?.get(select.value).neighbors[0];
+        similarityComparison.hidden = activeMode() !== "cross-group" || !allLeader || !crossGroupLeader;
+        if (similarityComparison.hidden) return;
+        if (allLeader.id === crossGroupLeader.id) {
+          similarityComparison.textContent = isJapanese
+            ? "1位は全候補と同じです。"
+            : "The top match is the same as with all candidates.";
+          return;
+        }
+        const before = conditions.get(allLeader.id);
+        similarityComparison.textContent = isJapanese
+          ? `1位が変わりました。全候補での1位は ${before.name}（${before.dose}）です。`
+          : `The top match changed. With all candidates, it was ${before.name} (${before.dose}).`;
+      }
+
       function renderNeighbors() {
-        if (similarities) showNeighbors(similarities.get(select.value), conditions, choose);
+        renderComparison();
+        const mode = activeMode();
+        const index = similarities.get(mode);
+        if (index) {
+          showNeighbors(index.get(select.value), conditions, choose);
+          return;
+        }
+        neighborList.replaceChildren();
+        neighborList.hidden = true;
+        if (index === undefined) {
+          similarityStatus.textContent = isJapanese ? "似た条件を読み込んでいます。" : "Loading similar conditions.";
+          return;
+        }
+        if (mode === "cross-group") {
+          similarityStatus.textContent = isJapanese
+            ? "別の測定グループの順位を読み込めませんでした。「全候補」で元の順位を確認できます。"
+            : "The ranking for other measurement groups could not be loaded. Select All candidates to view the original ranking.";
+          return;
+        }
+        similarityStatus.textContent = isJapanese
+          ? "似た条件を読み込めませんでした。実測件数は上で確認できます。"
+          : "Similar conditions could not be loaded. The measured counts are available above.";
       }
 
       function choose(id) {
@@ -162,15 +212,15 @@
 
       render();
       select.addEventListener("change", render);
+      similarityModes.addEventListener("change", renderNeighbors);
       panel.hidden = false;
-      loadSimilarities(conditions).then((index) => {
-        similarities = index;
-        renderNeighbors();
-      }).catch(() => {
-        similarityStatus.textContent = isJapanese
-          ? "似た条件を読み込めませんでした。実測件数は上で確認できます。"
-          : "Similar conditions could not be loaded. The measured counts are available above.";
-      });
+      for (const source of similaritySources) {
+        loadSimilarities(source, conditions).catch(() => null).then((index) => {
+          similarities.set(source.mode, index);
+          if (activeMode() === source.mode) renderNeighbors();
+          else renderComparison();
+        });
+      }
     } catch {
       error.hidden = false;
     } finally {
